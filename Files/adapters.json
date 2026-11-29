@@ -750,7 +750,8 @@
             "Databases",
             "Load Balancers",
             "Networks",
-            "Disks"
+            "Disks",
+            "Firewalls"
         ]
     },
     {
@@ -818,7 +819,13 @@
             "Users",
             "Network Routes",
             "Domains & URLs",
-            "Expenses"
+            "Expenses",
+            "Ai Knowledge Sources",
+            "Ai Autonomous Agents",
+            "Ai Guardrails",
+            "Ai Models",
+            "Ai Mcp Servers",
+            "Ai Tools"
         ]
     },
     {
@@ -884,8 +891,11 @@
             "Secrets",
             "Users",
             "Groups",
-            "Roles"
-    
+            "Roles",
+            "Ai Knowledge Sources",
+            "Ai Autonomous Agents",
+            "Ai Models",
+            "Ai Tools"
         ]
     },
     {
@@ -1296,6 +1306,19 @@
         ]
     },
     {
+        "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/atnt_wireless_ebonding_adapter.svg",
+        "name": "AT&T Wireless eBonding",
+        "href": "/docs/atnt-wireless-ebonding",
+        "description": "AT&T Wireless eBonding is a telecommunications integration API that provides the Wireless Inventory report of an enterprise account: its wireless lines, their users and the mobile devices and SIMs assigned to them.",
+        "solutionCategories": [
+            "ITAM/ITSM",
+            "CMDB"
+        ],
+        "assetsFetched": [
+            "Devices"
+        ]
+    },
+    {
         "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/atera_adapter.svg",
         "name": "Atera",
         "href": "/docs/atera",
@@ -1380,6 +1403,21 @@
         "assetsFetched": [
             "Users",
             "Groups"
+        ]
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/atomiq_vision_adapter.svg",
+        "name": "Atomiq Vision",
+        "href": "/docs/atomiq-vision",
+        "description": "Atomiq Vision is a vulnerability management and attack surface monitoring platform that provides network scanning, payload-based vulnerability verification, alerting, and compliance tools for external and internal assets.",
+        "solutionCategories": [
+            "VA Tool",
+            "Attack Surface Management"
+        ],
+        "assetsFetched": [
+            "Devices",
+            "SaaS Applications",
+            "Aggregated Security Findings"
         ]
     },
     {
@@ -2794,6 +2832,23 @@
         ]
     },
     {
+        "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/bugcrowd_adapter.svg",
+        "name": "Bugcrowd",
+        "href": "/docs/bugcrowd",
+        "description": "Bugcrowd is a crowdsourced security platform that provides vulnerability disclosure, penetration testing, and attack surface management to identify and remediate security weaknesses before exploitation.",
+        "solutionCategories": [
+            "AppSec",
+            "Attack Surface Management",
+            "VA Tool"
+        ],
+        "assetsFetched": [
+            "Aggregated Security Findings",
+            "SaaS Applications",
+            "Business Applications",
+            "Domains & URLs"
+        ]
+    },
+    {
         "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/build_kites_adapter.svg",
         "name": "Buildkite",
         "href": "/docs/Buildkite",
@@ -3272,7 +3327,8 @@
             "Networking"
         ],
         "assetsFetched": [
-            "Containers"
+            "Containers",
+            "Firewalls"
         ]
     },
     {
@@ -3361,6 +3417,19 @@
         ]
     },
     {
+        "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/cisco_ai_defense_adapter.svg",
+        "name": "Cisco AI Defense",
+        "href": "/docs/cisco-ai-defense",
+        "description": "Cisco AI Defense secures the development and use of AI applications, discovering, scanning and governing AI assets such as the MCP servers registered in its MCP Registry.",
+        "solutionCategories": [
+            "AppSec",
+            "Cloud Security"
+        ],
+        "assetsFetched": [
+            "Ai Mcp Servers"
+        ]
+    },
+    {
         "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/app_dynamics_adapter.svg",
         "name": "Cisco AppDynamics",
         "href": "/docs/App-Dynamics",
@@ -3400,7 +3469,8 @@
             "SaaS Applications",
             "Network Devices",
             "Licenses",
-            "Networks"
+            "Networks",
+            "Firewalls"
         ]
     },
     {
@@ -3612,6 +3682,23 @@
         ],
         "assetsFetched": [
             "Devices"
+        ]
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/cisco_security_cloud_control_adapter.svg",
+        "name": "Cisco Security Cloud Control",
+        "href": "/docs/cisco-security-cloud-control",
+        "description": "Cisco Security Cloud Control is a security management platform that provides cloud-delivered firewall management, policy orchestration, and inventory for Cisco Secure Firewall Threat Defense devices.",
+        "solutionCategories": [
+            "Firewall",
+            "Networking",
+            "Cloud Mgmt"
+        ],
+        "assetsFetched": [
+            "Devices",
+            "Application Resources",
+            "Firewalls",
+            "Users"
         ]
     },
     {
@@ -3868,7 +3955,8 @@
             "Load Balancers",
             "Network Routes",
             "Network Services",
-            "Application Settings"
+            "Application Settings",
+            "Firewalls"
         ]
     },
     {
@@ -4266,7 +4354,8 @@
             "Accounts",
             "Serverless Functions",
             "Compute Services",
-            "Object Storages"
+            "Object Storages",
+            "Networks"
         ]
     },
     {
@@ -5342,7 +5431,9 @@
             "Devices",
             "Network Services",
             "Load Balancers",
-            "Compute Services"
+            "Compute Services",
+            "Networks",
+            "Firewalls"
         ]
     },
     {
@@ -5386,6 +5477,19 @@
         ]
     },
     {
+        "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/dmarcian_adapter.svg",
+        "name": "dmarcian",
+        "href": "/docs/dmarcian",
+        "description": "dmarcian is a DMARC management platform that provides domain inventory, DMARC, SPF and DKIM record monitoring, domain groups, and email authentication reporting for email domains.",
+        "solutionCategories": [
+            "Email Security",
+            "Attack Surface Management"
+        ],
+        "assetsFetched": [
+            "Domains & URLs"
+        ]
+    },
+    {
         "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/dmarcly_adapter.svg",
         "name": "DMARCLY",
         "href": "/docs/Dmarcly",
@@ -5407,7 +5511,8 @@
             "Networking"
         ],
         "assetsFetched": [
-            "Devices"
+            "Devices",
+            "Domains & URLs"
         ]
     },
     {
@@ -5691,7 +5796,8 @@
             "Networking"
         ],
         "assetsFetched": [
-            "Network Services"
+            "Network Services",
+            "Domains & URLs"
         ]
     },
     {
@@ -5934,6 +6040,21 @@
             "Users",
             "Compute Services",
             "Devices"
+        ]
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/emerson_deltav_adapter.svg",
+        "name": "Emerson DeltaV",
+        "href": "/docs/emerson-deltav",
+        "description": "Emerson DeltaV is a distributed control system that provides process automation, controller and I/O management, and a system registration utility that exports workstation, controller, and field device inventory.",
+        "solutionCategories": [
+            "OT",
+            "Config/Patch Mgmt"
+        ],
+        "assetsFetched": [
+            "Devices",
+            "Software",
+            "SaaS Applications"
         ]
     },
     {
@@ -7439,7 +7560,13 @@
             "Network Routes",
             "Network Devices",
             "Domains & URLs",
-            "Secrets"
+            "Secrets",
+            "Ai Autonomous Agents",
+            "Ai Models",
+            "Ai Guardrails",
+            "Ai Mcp Servers",
+            "Ai Knowledge Sources",
+            "Ai Tools"
         ]
     },
     {
@@ -7589,6 +7716,19 @@
         "description": "GoSecure Titan EDR integrates endpoint, network, and email threat detection into a single endpoint detection and response service.",
         "solutionCategories": [
             "EDR/EPP"
+        ],
+        "assetsFetched": [
+            "Devices"
+        ]
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/grafana_cloud_adapter.svg",
+        "name": "Grafana Cloud",
+        "href": "/docs/grafana-cloud",
+        "description": "Grafana Cloud is an observability platform that provides metrics, logs, traces, and Fleet Management of telemetry collectors such as Grafana Alloy and OpenTelemetry Collector.",
+        "solutionCategories": [
+            "Infra Monitoring",
+            "IT Agent"
         ],
         "assetsFetched": [
             "Devices"
@@ -9712,6 +9852,22 @@
         ]
     },
     {
+        "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/kemp_loadmaster_adapter.svg",
+        "name": "Kemp LoadMaster",
+        "href": "/docs/kemp-loadmaster",
+        "description": "Kemp LoadMaster is an application delivery controller that provides load balancing, SSL offloading, and traffic management for networked applications and services.",
+        "solutionCategories": [
+            "Networking",
+            "Firewall",
+            "Certificate Mgmt"
+        ],
+        "assetsFetched": [
+            "Load Balancers",
+            "Certificates",
+            "Devices"
+        ]
+    },
+    {
         "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/kenna_adapter.svg",
         "name": "Kenna Security Platform",
         "href": "/docs/kenna-security-platform",
@@ -9820,7 +9976,9 @@
         "assetsFetched": [
             "Containers",
             "Compute Images",
-            "Devices"
+            "Devices",
+            "Firewalls",
+            "Load Balancers"
         ]
     },
     {
@@ -10201,7 +10359,8 @@
         ],
         "assetsFetched": [
             "Devices",
-            "Network Devices"
+            "Network Devices",
+            "Compute Services"
         ]
     },
     {
@@ -10232,6 +10391,20 @@
             "Users",
             "Devices",
             "Software"
+        ]
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/logmein_resolve_adapter.svg",
+        "name": "LogMeIn Resolve",
+        "href": "/docs/logmein-resolve",
+        "description": "LogMeIn Resolve (GoTo Resolve) is an IT management and remote support platform that provides unattended remote access, device monitoring, endpoint protection, patch management, and helpdesk ticketing for managed devices.",
+        "solutionCategories": [
+            "RMM",
+            "IT Agent",
+            "ITAM/ITSM"
+        ],
+        "assetsFetched": [
+            "Devices"
         ]
     },
     {
@@ -10806,7 +10979,11 @@
             "Audit/Compliance"
         ],
         "assetsFetched": [
-             
+            "Ai Autonomous Agents",
+            "Ai Guardrails",
+            "Ai Models",
+            "Ai Knowledge Sources",
+            "Ai Tools"
         ]
     },
     {
@@ -11075,7 +11252,8 @@
         ],
         "assetsFetched": [
             "Application Resources",
-            "Application Settings"
+            "Application Settings",
+            "Ai Autonomous Agents"
         ]
     },
     {
@@ -11134,7 +11312,8 @@
             "Networking"
         ],
         "assetsFetched": [
-            "Network Services"
+            "Network Services",
+            "Domains & URLs"
         ]
     },
     {
@@ -11315,7 +11494,9 @@
         "assetsFetched": [
             "Devices",
             "Users",
-            "Network Devices"
+            "Network Devices",
+            "Networks",
+            "Firewalls"
         ]
     },
     {
@@ -12069,6 +12250,23 @@
         ]
     },
     {
+        "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/neuvector_adapter.svg",
+        "name": "NeuVector",
+        "href": "/docs/neuvector",
+        "description": "NeuVector is a container security platform that provides Kubernetes and container runtime protection, vulnerability scanning, compliance checks, and network segmentation for hosts and workloads.",
+        "solutionCategories": [
+            "Containers",
+            "VA Tool",
+            "Cloud Security"
+        ],
+        "assetsFetched": [
+            "Devices",
+            "Containers",
+            "Aggregated Security Findings",
+            "SaaS Applications"
+        ]
+    },
+    {
         "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/new_relic_adapter.svg",
         "name": "New Relic",
         "href": "/docs/newrelic",
@@ -12395,7 +12593,9 @@
             "Users",
             "Devices",
             "Licenses",
-            "SaaS Applications"
+            "SaaS Applications",
+            "Networks",
+            "Firewalls"
         ]
     },
     {
@@ -12765,7 +12965,10 @@
             "Data Security"
         ],
         "assetsFetched": [
-            "Users"
+            "Users",
+            "Audit Activities",
+            "Ai Models",
+            "Ai Knowledge Sources"
         ]
     },
     {
@@ -12809,6 +13012,7 @@
             "Compute Services",
             "Networks",
             "Network Services",
+            "Firewalls",
             "Load Balancers",
             "Secrets",
             "Users",
@@ -14415,7 +14619,8 @@
             "Compliance Findings",
             "Roles",
             "Accounts",
-            "Application Settings"
+            "Application Settings",
+            "Domains & URLs"
         ]
     },
     {
@@ -14725,7 +14930,8 @@
             "Aggregated Security Findings",
             "SaaS Applications",
             "Users",
-            "Software"
+            "Software",
+            "Domains & URLs"
         ]
     },
     {
@@ -14931,7 +15137,8 @@
             "Compute Images",
             "Users",
             "Network Services",
-            "Organizational Units"
+            "Organizational Units",
+            "Compute Services"
         ]
     },
     {
@@ -15548,7 +15755,11 @@
             "Users",
             "Audit Activities",
             "Tickets",
-            "Groups"
+            "Groups",
+            "Ai Autonomous Agents",
+            "Ai Tools",
+            "Ai Mcp Servers",
+            "Ai Knowledge Sources"
         ]
     },
     {
@@ -15599,7 +15810,8 @@
         ],
         "assetsFetched": [
             "Users",
-            "Groups"
+            "Groups",
+            "Application Settings"
         ]
     },
     {
@@ -16076,6 +16288,7 @@
         ],
         "assetsFetched": [
             "Incidents",
+            "Configurations",
             "Devices",
             "Aggregated Security Findings",
             "SaaS Applications",
@@ -16815,7 +17028,8 @@
             "SaaS Applications",
             "Devices",
             "Software",
-            "Users"
+            "Users",
+            "Application Settings"
         ]
     },
     {
@@ -16855,6 +17069,22 @@
         ],
         "assetsFetched": [
             "Devices"
+        ]
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/spektion_adapter.svg",
+        "name": "Spektion",
+        "href": "/docs/Spektion",
+        "description": "Spektion is a software vulnerability management platform that provides visibility into installed software, runtime risk detections, and CVE vulnerabilities across endpoint assets.",
+        "solutionCategories": [
+            "VA Tool",
+            "Risk Mgmt"
+        ],
+        "assetsFetched": [
+            "Devices",
+            "Aggregated Security Findings",
+            "SaaS Applications",
+            "Software"
         ]
     },
     {
@@ -17274,7 +17504,9 @@
             "Encryption"
         ],
         "assetsFetched": [
-            "Devices"
+            "Devices",
+            "Licenses",
+            "SaaS Applications"
         ]
     },
     {
@@ -19026,7 +19258,8 @@
             "Users",
             "Compute Images",
             "Devices",
-            "Compute Services"
+            "Compute Services",
+            "Networks"
         ]
     },
     {
