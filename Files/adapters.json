@@ -836,12 +836,6 @@
             "Network Routes",
             "Domains & URLs",
             "Expenses",
-            "Ai Knowledge Sources",
-            "Ai Autonomous Agents",
-            "Ai Guardrails",
-            "Ai Models",
-            "Ai Mcp Servers",
-            "Ai Tools"
         ]
     },
     {
@@ -910,10 +904,6 @@
             "Users",
             "Groups",
             "Roles",
-            "Ai Knowledge Sources",
-            "Ai Autonomous Agents",
-            "Ai Models",
-            "Ai Tools"
         ]
     },
     {
@@ -3466,7 +3456,6 @@
             "Cloud Security"
         ],
         "assetsFetched": [
-            "Ai Mcp Servers"
         ]
     },
     {
@@ -7648,12 +7637,6 @@
             "Network Devices",
             "Domains & URLs",
             "Secrets",
-            "Ai Autonomous Agents",
-            "Ai Models",
-            "Ai Guardrails",
-            "Ai Mcp Servers",
-            "Ai Knowledge Sources",
-            "Ai Tools"
         ]
     },
     {
@@ -11099,11 +11082,6 @@
             "Audit/Compliance"
         ],
         "assetsFetched": [
-            "Ai Autonomous Agents",
-            "Ai Guardrails",
-            "Ai Models",
-            "Ai Knowledge Sources",
-            "Ai Tools"
         ]
     },
     {
@@ -11373,7 +11351,6 @@
         "assetsFetched": [
             "Application Resources",
             "Application Settings",
-            "Ai Autonomous Agents"
         ]
     },
     {
@@ -13087,9 +13064,7 @@
         ],
         "assetsFetched": [
             "Users",
-            "Audit Activities",
-            "Ai Models",
-            "Ai Knowledge Sources"
+            "Audit Activities"
         ]
     },
     {
@@ -13604,18 +13579,6 @@
             "Tickets",
             "Licenses",
             "SaaS Applications"
-        ]
-    },
-    {
-        "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/paloalto_cortex_adapter.svg",
-        "name": "Palo Alto Networks Cortex",
-        "href": "/docs/palo-alto-networks-cortex",
-        "description": "Palo Alto Networks Cortex is an open and integrated, AI-based continuous security platform, allowing security operations teams to speed the analysis of massive data sets.",
-        "solutionCategories": [
-            "Networking"
-        ],
-        "assetsFetched": [
-            "Devices"
         ]
     },
     {
@@ -15877,11 +15840,7 @@
             "Users",
             "Audit Activities",
             "Tickets",
-            "Groups",
-            "Ai Autonomous Agents",
-            "Ai Tools",
-            "Ai Mcp Servers",
-            "Ai Knowledge Sources"
+            "Groups"
         ]
     },
     {
