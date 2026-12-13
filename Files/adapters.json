@@ -509,6 +509,22 @@
         ]
     },
     {
+        "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/aikido_adapter.svg",
+        "name": "Aikido",
+        "href": "/docs/aikido",
+        "description": "Aikido is a secure code platform that provides code, dependency, container, and cloud security scanning with issue tracking, remediation guidance, and automated fix proposals.",
+        "solutionCategories": [
+            "AppSec",
+            "VA Tool",
+            "Cloud Security"
+        ],
+        "assetsFetched": [
+            "SaaS Applications",
+            "Application Resources",
+            "Aggregated Security Findings"
+        ]
+    },
+    {
         "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/aircall_adapter.svg",
         "name": "Aircall",
         "href": "/docs/Aircall",
@@ -819,7 +835,7 @@
             "Users",
             "Network Routes",
             "Domains & URLs",
-            "Expenses"
+            "Expenses",
         ]
     },
     {
@@ -862,13 +878,15 @@
         "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/anomali_threatstream_adapter.svg",
         "name": "Anomali ThreatStream",
         "href": "/docs/Anomali-Threatstream",
-        "description": "Anomali ThreatStream is a threat intelligence management platform.",
+        "description": "Anomali ThreatStream is a threat intelligence management platform. The adapter fetches IP indicators as devices and the organization's ThreatStream users as users. With 'Enrich security findings with exploited CVEs' on, it also adds ThreatStream's exploited-CVE intelligence to the Aggregated Security Findings of those CVEs.",
         "solutionCategories": [
             "Threat Intel"
         ],
         "assetsFetched": [
             "Devices",
-            "Users"
+            "Users",
+            "SaaS Applications",
+            "Aggregated Security Findings"
         ]
     },
     {
@@ -885,7 +903,7 @@
             "Secrets",
             "Users",
             "Groups",
-            "Roles"
+            "Roles",
         ]
     },
     {
@@ -1689,6 +1707,23 @@
         ]
     },
     {
+        "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/azion_adapter.svg",
+        "name": "Azion",
+        "href": "/docs/azion",
+        "description": "Azion is an edge computing platform that provides content delivery, edge application hosting, DNS, TLS certificate management, and web application firewall protection for internet-facing workloads.",
+        "solutionCategories": [
+            "Networking",
+            "Firewall",
+            "Attack Surface Management"
+        ],
+        "assetsFetched": [
+            "Application Services",
+            "Domains & URLs",
+            "Firewalls",
+            "Certificates"
+        ]
+    },
+    {
         "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/azure_classic_adapter.svg",
         "name": "Azure Classic VMs",
         "href": "/docs/azure-classic",
@@ -1851,7 +1886,8 @@
         ],
         "assetsFetched": [
             "Users",
-            "Devices"
+            "Devices",
+            "Firewalls"
         ]
     },
     {
@@ -2565,7 +2601,9 @@
             "RMM"
         ],
         "assetsFetched": [
-            "Devices"
+            "Devices",
+            "Software",
+            "SaaS Applications"
         ]
     },
     {
@@ -3001,7 +3039,8 @@
             "Certificates",
             "Audit Activities",
             "Application Resources",
-            "Domains & URLs"
+            "Domains & URLs",
+            "Aggregated Security Findings"
         ]
     },
     {
@@ -3389,7 +3428,8 @@
         "assetsFetched": [
             "Devices",
             "Firewalls",
-            "Users"
+            "Users",
+            "Networks"
         ]
     },
     {
@@ -3416,7 +3456,6 @@
             "Cloud Security"
         ],
         "assetsFetched": [
-            "Ai Mcp Servers"
         ]
     },
     {
@@ -3585,6 +3624,22 @@
         ],
         "assetsFetched": [
             "Devices"
+        ]
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/cisco_iq_adapter.svg",
+        "name": "Cisco IQ",
+        "href": "/docs/cisco-iq",
+        "description": "Cisco IQ is an AI-powered support and services platform that provides Cisco asset inventory, contract coverage, lifecycle milestones, and security assessments through an API.",
+        "solutionCategories": [
+            "ITAM/ITSM",
+            "Networking",
+            "VA Tool"
+        ],
+        "assetsFetched": [
+            "Devices",
+            "Aggregated Security Findings",
+            "SaaS Applications"
         ]
     },
     {
@@ -4665,7 +4720,8 @@
         ],
         "assetsFetched": [
             "Users",
-            "Devices"
+            "Devices",
+            "Roles"
         ]
     },
     {
@@ -4721,7 +4777,8 @@
             "Data Security"
         ],
         "assetsFetched": [
-            "Devices"
+            "Devices",
+            "Users"
         ]
     },
     {
@@ -5068,7 +5125,8 @@
             "Application Resources",
             "Groups",
             "Roles",
-            "Secrets"
+            "Secrets",
+            "Application Settings"
         ]
     },
     {
@@ -5096,6 +5154,7 @@
         ],
         "assetsFetched": [
             "Devices",
+            "Domains & URLs",
             "Application Settings"
         ]
     },
@@ -5669,6 +5728,20 @@
         ],
         "assetsFetched": [
             "Application Resources"
+        ]
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/dtex_adapter.svg",
+        "name": "DTEX",
+        "href": "/docs/dtex",
+        "description": "DTEX is an insider risk management platform that provides endpoint telemetry, user behavior analytics, and behavioral alerts to detect data loss and risky user activity.",
+        "solutionCategories": [
+            "UEBA",
+            "DLP",
+            "IT Agent"
+        ],
+        "assetsFetched": [
+            "Devices"
         ]
     },
     {
@@ -6931,7 +7004,6 @@
         ],
         "assetsFetched": [
             "Devices",
-            "Firewalls",
             "Licenses",
             "SaaS Applications"
         ]
@@ -7158,6 +7230,19 @@
         "assetsFetched": [
             "Users",
             "Devices"
+        ]
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/frame_security_adapter.svg",
+        "name": "Frame Security",
+        "href": "/docs/frame-security",
+        "description": "Frame Security is a security awareness platform that provides phishing simulation, security training, and human risk scoring to assess and reduce employee risk.",
+        "solutionCategories": [
+            "Security Awareness",
+            "Risk Mgmt"
+        ],
+        "assetsFetched": [
+            "Users"
         ]
     },
     {
@@ -7517,7 +7602,8 @@
             "Aggregated Security Findings",
             "SaaS Applications",
             "Devices",
-            "Software"
+            "Software",
+            "Users"
         ]
     },
     {
@@ -7550,7 +7636,7 @@
             "Network Routes",
             "Network Devices",
             "Domains & URLs",
-            "Secrets"
+            "Secrets",
         ]
     },
     {
@@ -7743,6 +7829,8 @@
             "VA Tool"
         ],
         "assetsFetched": [
+            "Aggregated Security Findings",
+            "SaaS Applications",
             "Devices"
         ]
     },
@@ -7826,7 +7914,8 @@
         ],
         "assetsFetched": [
             "Users",
-            "Devices"
+            "Devices",
+            "Firewalls"
         ]
     },
     {
@@ -7898,7 +7987,8 @@
         ],
         "assetsFetched": [
             "Users",
-            "Devices"
+            "Devices",
+            "Tickets"
         ]
     },
     {
@@ -7911,7 +8001,8 @@
         ],
         "assetsFetched": [
             "Users",
-            "Devices"
+            "Devices",
+            "Load Balancers"
         ]
     },
     {
@@ -8397,6 +8488,19 @@
         ]
     },
     {
+        "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/hpe_msa_adapter.svg",
+        "name": "HPE MSA",
+        "href": "/docs/hpe-msa",
+        "description": "HPE MSA is an entry-level storage array family that provides block storage volumes, disk pools, and controller management through a Redfish and Swordfish REST interface.",
+        "solutionCategories": [
+            "Storage Mgmt"
+        ],
+        "assetsFetched": [
+            "Devices",
+            "Disks"
+        ]
+    },
+    {
         "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/hpe_san_adapter.svg",
         "name": "HPE Nimble SAN",
         "href": "/docs/hpe-san",
@@ -8417,7 +8521,9 @@
             "ITAM/ITSM"
         ],
         "assetsFetched": [
-            "Devices"
+            "Devices",
+            "Incidents",
+            "Audit Activities"
         ]
     },
     {
@@ -8466,6 +8572,19 @@
             "Infra Monitoring",
             "Networking",
             "Cloud Infra"
+        ],
+        "assetsFetched": [
+            "Devices"
+        ]
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/huawei_imaster_nce_ip_adapter.svg",
+        "name": "Huawei iMaster NCE-IP",
+        "href": "/docs/huawei-imaster-nce-ip",
+        "description": "Huawei iMaster NCE-IP is a network management and control platform that provides inventory, configuration, provisioning, and monitoring of IP network elements such as routers and switches.",
+        "solutionCategories": [
+            "Networking",
+            "Infra Monitoring"
         ],
         "assetsFetched": [
             "Devices"
@@ -9664,7 +9783,8 @@
             "Firewalls",
             "Object Storages",
             "Domains & URLs",
-            "Groups"
+            "Groups",
+            "Application Resources"
         ]
     },
     {
@@ -9889,11 +10009,10 @@
             "IAM"
         ],
         "assetsFetched": [
-            "Devices",
-            "Users",
             "Certificates",
+            "SaaS Applications",
             "Licenses",
-            "SaaS Applications"
+            "Users"
         ]
     },
     {
@@ -11231,7 +11350,7 @@
         ],
         "assetsFetched": [
             "Application Resources",
-            "Application Settings"
+            "Application Settings",
         ]
     },
     {
@@ -12445,7 +12564,8 @@
         ],
         "assetsFetched": [
             "Users",
-            "Devices"
+            "Devices",
+            "Application Settings"
         ]
     },
     {
@@ -12944,9 +13064,7 @@
         ],
         "assetsFetched": [
             "Users",
-            "Audit Activities",
-            "Ai Models",
-            "Ai Knowledge Sources"
+            "Audit Activities"
         ]
     },
     {
@@ -13431,7 +13549,9 @@
         ],
         "assetsFetched": [
             "Incidents",
-            "Business Applications"
+            "Business Applications",
+            "Aggregated Security Findings",
+            "SaaS Applications"
         ]
     },
     {
@@ -13985,7 +14105,6 @@
             "Application Addon Instances",
             "Application Keys",
             "User Initiated Extension Instances",
-            "Users",
             "Extensions",
             "Admin Managed Extensions",
             "Application Addons",
@@ -16979,6 +17098,19 @@
         ]
     },
     {
+        "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/sophos_firewall_adapter.svg",
+        "name": "Sophos Firewall",
+        "href": "/docs/sophos-firewall",
+        "description": "Sophos Firewall is a next-generation firewall operating system for XGS series appliances that provides firewall and NAT rules, intrusion prevention, web filtering, and VPN.",
+        "solutionCategories": [
+            "Firewall",
+            "Networking"
+        ],
+        "assetsFetched": [
+            "Firewalls"
+        ]
+    },
+    {
         "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/mobi_control_adapter.svg",
         "name": "SOTI MobiControl",
         "href": "/docs/soti-mobicontrol",
@@ -17675,7 +17807,8 @@
         ],
         "assetsFetched": [
             "Devices",
-            "Users"
+            "Users",
+            "Firewalls"
         ]
     },
     {
@@ -17915,7 +18048,8 @@
         "assetsFetched": [
             "Incidents",
             "Users",
-            "Devices"
+            "Devices",
+            "Groups"
         ]
     },
     {
@@ -19600,6 +19734,7 @@
             "Cloud Security"
         ],
         "assetsFetched": [
+            "Application Resources",
             "Application Settings",
             "Networks",
             "Disks",
