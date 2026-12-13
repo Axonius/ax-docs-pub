@@ -835,7 +835,7 @@
             "Users",
             "Network Routes",
             "Domains & URLs",
-            "Expenses",
+            "Expenses"
         ]
     },
     {
@@ -903,7 +903,7 @@
             "Secrets",
             "Users",
             "Groups",
-            "Roles",
+            "Roles"
         ]
     },
     {
@@ -7636,7 +7636,7 @@
             "Network Routes",
             "Network Devices",
             "Domains & URLs",
-            "Secrets",
+            "Secrets"
         ]
     },
     {
@@ -11350,7 +11350,7 @@
         ],
         "assetsFetched": [
             "Application Resources",
-            "Application Settings",
+            "Application Settings"
         ]
     },
     {
