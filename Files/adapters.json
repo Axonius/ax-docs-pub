@@ -7674,13 +7674,7 @@
             "Network Routes",
             "Network Devices",
             "Domains & URLs",
-            "Secrets",
-            "Ai Autonomous Agents",
-            "Ai Models",
-            "Ai Guardrails",
-            "Ai Mcp Servers",
-            "Ai Knowledge Sources",
-            "Ai Tools"
+            "Secrets"
         ]
     },
     {
