@@ -116,7 +116,8 @@
         ],
         "assetsFetched": [
             "Devices",
-            "Load Balancers"
+            "Load Balancers",
+            "Domains & URLs"
         ]
     },
     {
@@ -611,7 +612,7 @@
     {
         "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/akamai_cdn_cloud_adapter.svg",
         "name": "Akamai CDN Cloud",
-        "href": "",
+        "href": "/docs/akamai-cdn-cloud",
         "description": "Akamai CDN Cloud is a content delivery network that accelerates web and video content delivery globally.",
         "solutionCategories": [
             "Cloud Infra",
@@ -904,6 +905,22 @@
             "Users",
             "Groups",
             "Roles"
+        ]
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/claude_platform_adapter.svg",
+        "name": "Anthropic – Claude Platform",
+        "href": "/docs/anthropic",
+        "description": "Claude Platform is Anthropic's API and developer platform. It provides API key inventory, user and workspace management for the organization, and visibility into Claude managed agents, models, tools and the files their sessions use as knowledge sources.",
+        "solutionCategories": [
+            "IAM",
+            "SaaS Management",
+            "Audit/Compliance"
+        ],
+        "assetsFetched": [
+            "Secrets",
+            "Users",
+            "Groups"
         ]
     },
     {
@@ -1351,6 +1368,7 @@
         "assetsFetched": [
             "SaaS Applications",
             "Devices",
+            "Licenses",
             "Software"
         ]
     },
@@ -2607,6 +2625,22 @@
         ]
     },
     {
+        "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/bmc_helix_adapter.svg",
+        "name": "BMC BladeLogic Client Automation (Marimba)",
+        "href": "/docs/bmc-helix",
+        "description": "Helix Client Management automates endpoint management, provides a view of hardware installations, ensures device adherence to organizational and industry policies, and supports systems and software currency",
+        "solutionCategories": [
+            "IT Agent",
+            "MDM/EMM",
+            "RMM"
+        ],
+        "assetsFetched": [
+            "SaaS Applications",
+            "Devices",
+            "Software"
+        ]
+    },
+    {
         "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/bmc_footprints_adapter.svg",
         "name": "BMC FootPrints",
         "href": "/docs/Bmc-Footprints",
@@ -2621,19 +2655,19 @@
         ]
     },
     {
-        "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/bmc_helix_adapter.svg",
+        "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/bmc_client_management_adapter.svg",
         "name": "BMC Helix Client Management",
-        "href": "/docs/bmc-helix",
-        "description": "Helix Client Management automates endpoint management, provides a view of hardware installations, ensures device adherence to organizational and industry policies, and supports systems and software currency",
+        "href": "/docs/bmc-client-management",
+        "description": "BMC Helix Client Management is an endpoint management platform that provides asset discovery, hardware and software inventory, patch management, software deployment and compliance for managed devices.",
         "solutionCategories": [
-            "IT Agent",
-            "MDM/EMM",
-            "RMM"
+            "Config/Patch Mgmt",
+            "UEM",
+            "ITAM/ITSM"
         ],
         "assetsFetched": [
-            "SaaS Applications",
             "Devices",
-            "Software"
+            "Software",
+            "SaaS Applications"
         ]
     },
     {
@@ -3456,6 +3490,8 @@
             "Cloud Security"
         ],
         "assetsFetched": [
+            "Aggregated Security Findings",
+            "SaaS Applications"
         ]
     },
     {
@@ -4663,6 +4699,7 @@
             "Domains & URLs",
             "Network Routes",
             "Licenses",
+            "Expenses",
             "Application Settings",
             "Compute Services",
             "Tickets"
@@ -6566,7 +6603,8 @@
         "assetsFetched": [
             "Devices",
             "Load Balancers",
-            "Network Routes"
+            "Network Routes",
+            "Firewalls"
         ]
     },
     {
@@ -7962,6 +8000,23 @@
         ],
         "assetsFetched": [
             "Users"
+        ]
+    },
+    {
+        "logo": "https://raw.githubusercontent.com/Axonius/ax-docs-pub/refs/heads/main/img/adapter_icons/hadrian_adapter.svg",
+        "name": "Hadrian",
+        "href": "/docs/Hadrian",
+        "description": "Hadrian is an external attack surface management and automated offensive security platform that discovers internet-facing assets and continuously tests them for exploitable risks.",
+        "solutionCategories": [
+            "Attack Surface Management",
+            "VA Tool"
+        ],
+        "assetsFetched": [
+            "Domains & URLs",
+            "Devices",
+            "Certificates",
+            "Aggregated Security Findings",
+            "SaaS Applications"
         ]
     },
     {
@@ -10108,6 +10163,8 @@
             "Aggregated Security Findings",
             "SaaS Applications",
             "Users",
+            "Groups",
+            "Roles",
             "Devices",
             "Containers",
             "Compute Images"
@@ -10357,7 +10414,8 @@
             "ITAM/ITSM"
         ],
         "assetsFetched": [
-            "Devices"
+            "Devices",
+            "Certificates"
         ]
     },
     {
@@ -11082,6 +11140,7 @@
             "Audit/Compliance"
         ],
         "assetsFetched": [
+            "Ai Tools"
         ]
     },
     {
@@ -12250,7 +12309,8 @@
             "Application Addon Instances",
             "Application Keys",
             "User Initiated Extension Instances",
-            "Devices"
+            "Devices",
+            "Firewalls"
         ]
     },
     {
@@ -13063,8 +13123,7 @@
             "Data Security"
         ],
         "assetsFetched": [
-            "Users",
-            "Audit Activities"
+            "Users"
         ]
     },
     {
@@ -13694,7 +13753,8 @@
             "Firewalls",
             "Network Routes",
             "Network Devices",
-            "Certificates"
+            "Certificates",
+            "Domains & URLs"
         ]
     },
     {
@@ -14162,7 +14222,17 @@
             "IAM"
         ],
         "assetsFetched": [
-            "Users"
+            "Users",
+            "User Extensions",
+            "Admin Managed Extension Instances",
+            "Admin Managed Extensions",
+            "Application Addon Instances",
+            "Application Addons",
+            "Application Keys",
+            "SaaS Applications",
+            "Extensions",
+            "User Initiated Extension Instances",
+            "User Initiated Extensions"
         ]
     },
     {
@@ -17445,7 +17515,9 @@
         ],
         "assetsFetched": [
             "Users",
-            "Devices"
+            "Devices",
+            "Software",
+            "SaaS Applications"
         ]
     },
     {
@@ -19089,7 +19161,8 @@
         ],
         "assetsFetched": [
             "Devices",
-            "Users"
+            "Users",
+            "Incidents"
         ]
     },
     {
@@ -19395,7 +19468,9 @@
             "Networking"
         ],
         "assetsFetched": [
-            "Devices"
+            "Devices",
+            "Networks",
+            "Firewalls"
         ]
     },
     {
@@ -19619,7 +19694,8 @@
         ],
         "assetsFetched": [
             "Devices",
-            "Certificates"
+            "Certificates",
+            "Domains & URLs"
         ]
     },
     {
@@ -20166,7 +20242,10 @@
             "Threat Intel"
         ],
         "assetsFetched": [
-            "Users"
+            "Users",
+            "Application Resources",
+            "Domains & URLs",
+            "Networks"
         ]
     },
     {
