@@ -836,13 +836,7 @@
             "Users",
             "Network Routes",
             "Domains & URLs",
-            "Expenses",
-            "Ai Knowledge Sources",
-            "Ai Autonomous Agents",
-            "Ai Guardrails",
-            "Ai Models",
-            "Ai Mcp Servers",
-            "Ai Tools"
+            "Expenses"
         ]
     },
     {
@@ -910,11 +904,7 @@
             "Secrets",
             "Users",
             "Groups",
-            "Roles",
-            "Ai Knowledge Sources",
-            "Ai Autonomous Agents",
-            "Ai Models",
-            "Ai Tools"
+            "Roles"
         ]
     },
     {
@@ -930,12 +920,7 @@
         "assetsFetched": [
             "Secrets",
             "Users",
-            "Groups",
-            "Ai Knowledge Sources",
-            "Ai Autonomous Agents",
-            "Ai Models",
-            "Ai Tools",
-            "Ai Mcp Servers"
+            "Groups"
         ]
     },
     {
@@ -11164,10 +11149,6 @@
             "Audit/Compliance"
         ],
         "assetsFetched": [
-            "Ai Autonomous Agents",
-            "Ai Guardrails",
-            "Ai Models",
-            "Ai Knowledge Sources",
             "Ai Tools"
         ]
     },
@@ -11437,10 +11418,7 @@
         ],
         "assetsFetched": [
             "Application Resources",
-            "Application Settings",
-            "Ai Autonomous Agents",
-            "Ai Knowledge Sources",
-            "Ai Tools"
+            "Application Settings"
         ]
     },
     {
@@ -13154,10 +13132,7 @@
             "Data Security"
         ],
         "assetsFetched": [
-            "Users",
-            "Audit Activities",
-            "Ai Models",
-            "Ai Knowledge Sources"
+            "Users"
         ]
     },
     {
@@ -15944,11 +15919,7 @@
             "Users",
             "Audit Activities",
             "Tickets",
-            "Groups",
-            "Ai Autonomous Agents",
-            "Ai Tools",
-            "Ai Mcp Servers",
-            "Ai Knowledge Sources"
+            "Groups"
         ]
     },
     {
@@ -19877,8 +19848,7 @@
             "Secrets",
             "Configurations",
             "Firewalls",
-            "Organizational Units",
-            "Ai Autonomous Agents"
+            "Organizational Units"
         ]
     },
     {
